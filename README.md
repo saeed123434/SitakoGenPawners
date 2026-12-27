@@ -1,24 +1,26 @@
-# SitakoGenPawners
+<div dir="rtl">
 
-> Advanced Generator & Custom Mob Spawner suite for Paper 1.20.1 with fuel, upgrades, trust, limits, and economy integration.
+# SitakoGenPawners 🇮🇷
 
-**Version:** `${project.version}` · **Platform:** `Paper 1.20+` · **Java:** `17+` · **Source Files:** `57 main / 1 test`
+> پلاگین جامع ژنراتور و اسپاونرهای سفارشی برای Paper 1.20.1 با سیستم سوخت، ارتقا، محدودیت رنک، تراست و اقتصاد پویا
+
+**نسخه:** `${project.version}` · **پلتفرم:** `Paper 1.20+` · **جاوا:** `17+` · **فایل‌های سورس:** `57 اصلی / 1 تست`
 
 ---
 
-## How It Works
+## نحوه کارکرد پلاگین
 
-Combines tiered resource Generators and upgraded custom Mob Spawners into a unified progression engine. Players forge, upgrade, fuel, and share generators/spawners via `/generators`, `/genforge`, `/gentrust`, `/genfuel`, and `/spawnerforge`, while admins balance limits and dynamic drop prices via `/genlimit` and `/geneconomy`.
+ژنراتورهای تولید منابع و اسپاونرهای پیشرفته ماب را در یک سیستم یکپارچه ترکیب می‌کند. بازیکنان می‌توانند از طریق `/generators`, `/genforge`, `/gentrust`, `/genfuel` و `/spawnerforge` ژنراتورها را ارتقا دهند، سوخت‌رسانی کنند و با دوستان خود به اشتراک بگذارند.
 
-## Key Features
+## ویژگی‌های کلیدی
 
-- Tiered item Generators and custom Mob Spawners with holographic status & upgrade GUIs.
-- Fuel mechanics (`/genfuel`), per-rank placement limits (`/genlimit`), and plot/player trust (`/gentrust`).
-- Dynamic economy pricing (`/geneconomy`) and visual forge editors (`/genforge`, `/spawnerforge`).
+- ژنراتورهای سطح‌بندی‌شده و اسپاونرهای اختصاصی همراه با هولوگرام و منوی ارتقا.
+- سیستم سوخت (`/genfuel`)، سقف تعداد بر اساس رنک (`/genlimit`) و اشتراک‌گذاری (`/gentrust`).
+- مدیریت قیمت‌های اقتصاد (`/geneconomy`) و ویرایشگر درون‌گیم (`/genforge`, `/spawnerforge`).
 
-## Commands
+## دستورات (Commands)
 
-| Command | Usage | Description |
+| دستور | نحوه استفاده | توضیح |
 | :--- | :--- | :--- |
 | `/generators` | `/generators [subcommand]` | Opens the Master Generator Control Center GUI (OP-Only) |
 | `/genforge` | `/genforge` | Opens the 54-slot Generator Forge creator GUI (OP-Only) |
@@ -32,9 +34,9 @@ Combines tiered resource Generators and upgraded custom Mob Spawners into a unif
 | `/spawnerforge` | `/spawnerforge` | Opens the Mob Spawner Forge creator GUI (OP-Only) |
 | `/givespawner` | `/givespawner <player> <mob|preset> [interval] [mobs] [stack]` | Gives custom mob spawner item to a player (OP/Console/Store) |
 
-## Permissions
+## دسترسی‌ها (Permissions)
 
-| Permission Node | Default | Description |
+| نود دسترسی | پیش‌فرض | توضیح |
 | :--- | :---: | :--- |
 | `sitakogenpawners.admin` | `op` | Allows administrative access to SitakoGenPawners systems |
 | `sitakogenpawners.use` | `true` | Allows players to use and trust generators |
@@ -46,21 +48,27 @@ Combines tiered resource Generators and upgraded custom Mob Spawners into a unif
 | `beacongenerators.use` | `true` | Legacy permission alias for use |
 | `beacongenerators.autosell` | `op` | Legacy permission alias for autosell |
 
-## Configuration & Integrations
+## تنظیمات و پیش‌نیازها
 
-- Vault API
-- Optional integrations: `Vault`, `SitakoShop`
-- `config.yml` sections: `hologram`, `upgrade`, `autosell`, `limits`, `protection`, `presets`, `mining`, `particles`, `fuel`, `rendering`, `gui`, `persistence`
+- اتصال به **Vault API**
+- ادغام‌های اختیاری: `Vault`، `SitakoShop`
+- بخش‌های `config.yml`: `hologram`، `upgrade`، `autosell`، `limits`، `protection`، `presets`، `mining`، `particles`، `fuel`، `rendering`، `gui`، `persistence`
 
-## Build & Installation
+## بیلد و نصب (Build & Install)
+
+</div>
 
 ```bash
 mvn clean package
 ```
 
-1. Copy the compiled JAR from `target/` into your server's `plugins/` folder.
-2. Restart the server to generate default configuration files.
+<div dir="rtl">
+
+1. فایل `.jar` ساخته‌شده را از پوشه `target/` به پوشه `plugins/` سرور خود منتقل کنید.
+2. سرور را ری‌استارت کنید تا فایل‌های تنظیمات پیش‌فرض ساخته شوند.
 
 ---
 
-*Part of the **TakoMC / Sitako** custom Minecraft plugin suite.*
+ساخته‌شده با ❤️ توسط **saeed1234** 🇮🇷 — توسعه‌دهنده پلاگین‌های اختصاصی ماینکرفت (**TakoMC / Sitako**)
+
+</div>
