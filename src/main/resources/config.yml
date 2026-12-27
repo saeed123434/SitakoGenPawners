@@ -1,0 +1,111 @@
+# ==========================================================
+#                         SitakoGenPawners
+#              Created & Developed by saeed1389
+# ==========================================================
+
+# Settings for the native TextDisplay hologram above beacons
+hologram:
+  enabled: true
+  # Vertical offset above the beacon block
+  offset-y: 1.5
+  # Billboard setting: VERTICAL (prevents tilt overlap) or CENTER
+  billboard: "VERTICAL"
+  # Compact format: 3 sleek lines, short dividers to prevent side-by-side collisions
+  compact-mode: true
+  # Line 1 title
+  title: "<gradient:#00f2fe:#4facfe><bold>⚡ GENERATOR ⚡</bold></gradient>"
+  divider: "<gray><strikethrough>─── ❖ ───</strikethrough></gray>"
+
+# Capacity Upgrade Settings (Requires Vault)
+upgrade:
+  # Master toggle: allows server owner to enable or disable beacon storage upgrades
+  enabled: true
+  # Additional capacity granted per upgrade
+  increment: 250
+  # Base monetary cost
+  base-cost: 1000.0
+  # Additional cost per current capacity point: cost = base-cost + (currentCapacity * cost-per-capacity)
+  cost-per-capacity: 2.0
+
+# Auto-Sell System Settings (Requires Vault)
+autosell:
+  # Master switch for Auto-Sell (if false, Auto-Sell is disabled server-wide)
+  enabled: true
+  # Notification mode: ACTIONBAR (recommended, zero chat spam), CHAT, or NONE
+  notification-mode: "ACTIONBAR"
+  # Aggregated payout summary interval in seconds (default: 60 seconds / 1 minute)
+  summary-interval-seconds: 60
+  # Allow players to purchase Auto-Sell in GUI with Vault currency (false = Rank-Only!)
+  allow-buyable: false
+  # Allow players to unlock Auto-Sell by consuming an Activation Core voucher (false = Rank-Only!)
+  allow-redeemable: false
+  # Allow players with permission 'sitakogenpawners.autosell' (Supreme+ ranks) to use Auto-Sell
+  allow-permission: true
+  # If true, Auto-Sell is unlocked automatically for all players
+  free-for-all: false
+  # Cost to buy Auto-Sell when allow-buyable is true
+  buy-cost: 5000.0
+
+# Player Placement Limits & Anti-Lag
+limits:
+  # Default maximum active beacon generators per player (0 = Unlimited)
+  # Players can also have custom limits set via /beaconlimit or permissions
+  max-beacons-per-player: 0
+  # Maximum generators allowed per chunk (0 = Unlimited)
+  max-generators-per-chunk: 0
+
+# Player Ownership & Protection
+protection:
+  # Master toggle for ownership lock and /beacontrust
+  trust-enabled: true
+
+# Preset Shop System
+presets:
+  # Master toggle for the Beacon Presets / Shop system
+  enabled: true
+
+# Mining & Harvesting Modes
+mining:
+  # Break beacons and custom chests instantly on hit
+  instant: true
+  # Broken beacons and chests go directly into player inventory instead of dropping on ground
+  direct-delivery: true
+
+# Cyber Particle FX & Sound Effects
+particles:
+  # Double helix particle ring around active generating beacons
+  helix-enabled: true
+  # Chime sound effects and subtle sparks upon drop generation
+  drop-effects: true
+  # Cyber laser particle beam flowing to linked vacuum storage chests
+  chest-link-trails: true
+
+# Fuel & Energy System (Optional Economy Sink)
+fuel:
+  # Master toggle: if false, generators do not require fuel to run
+  enabled: false
+  # Fuel mode: "ITEMS" (fuel cells only), "MONEY" (Vault money recharge), or "BOTH"
+  mode: "BOTH"
+  # Default max fuel energy capacity
+  max-capacity: 1000
+  # Energy consumed per drop event
+  burn-per-drop: 1
+  # Money recharge settings
+  money-cost-per-charge: 500.0
+  energy-per-money-charge: 500
+
+
+# Rendering and visibility distance settings
+rendering:
+  # Chunk radius for TextDisplay hologram visibility (1-16 chunks, default 3 chunks = 48 blocks)
+  chunk-radius: 3
+
+# GUI Configuration
+gui:
+  forge-title: "<dark_gray>🛠 <bold>Beacon Forge</bold></dark_gray>"
+  storage-title: "<dark_aqua><bold>⚡ Beacon Generator</bold></dark_aqua>"
+
+# Persistence settings
+persistence:
+  # How often (in seconds) to automatically save placed beacon states to generators.yml
+  auto-save-interval: 180

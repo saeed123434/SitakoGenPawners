@@ -1,0 +1,80 @@
+name: SitakoGenPawners
+version: '${project.version}'
+main: com.sitakogenpawners.SitakoGenPawnersPlugin
+api-version: '1.20'
+author: saeed1389
+authors: [saeed1389, Sitako]
+description: SitakoGenPawners - Advanced Generator & Mob Spawner Suite for Paper 1.20.1
+softdepend: [Vault, SitakoShop]
+commands:
+  generators:
+    description: Opens the Master Generator Control Center GUI (OP-Only)
+    aliases: [sitakogenpawners, sgp, genpawners, gp, generator, gens, gen, beacongenerators, beacongenerator, bg]
+    usage: /generators [subcommand]
+  genforge:
+    description: Opens the 54-slot Generator Forge creator GUI (OP-Only)
+    aliases: [gpforge, gf, gforge, forge, beaconforge, bf]
+    usage: /genforge
+  gensetting:
+    description: Opens the 2-page Generator Settings & Price Manager GUI (OP-Only)
+    aliases: [gpsetting, gs, gsetting, beaconsetting, bs]
+    usage: /gensetting
+  geneconomy:
+    description: Administrative management for item sell prices and economy (OP-Only)
+    aliases: [gpeconomy, ge, geconomy, beaconeconomy, be]
+    usage: /geneconomy [gui|info|get|set|reload|reset] [args]
+  genhelp:
+    description: Directly opens the interactive tutorial guide GUI (OP-Only)
+    aliases: [gphelp, gh, ghelp, beaconhelp, bh, bhelp]
+    usage: /genhelp
+  givegenerator:
+    description: Preset generator management and distribution (OP/Console/Store)
+    aliases: [givegp, gengive, givegen, givebeacon, gb]
+    usage: /givegenerator <player|create|save|remove> [args]
+  gentrust:
+    description: Trusts or untrusts players to access your placed generators and vacuum chests
+    aliases: [gptrust, gtrust, beacontrust, btrust]
+    usage: /gentrust <add|remove|list> [player]
+  genlimit:
+    description: Manages generator placement limits for players (OP-Only)
+    aliases: [gplimit, glimit, beaconlimit, blimit]
+    usage: /genlimit <add|set|get|reset> <player> [amount]
+  genfuel:
+    description: Generator fuel and battery energy administration (OP-Only)
+    aliases: [gpfuel, gfuel, generatorfuel, beaconfuel]
+  spawnerforge:
+    description: Opens the Mob Spawner Forge creator GUI (OP-Only)
+    aliases: [gpspawnerforge, sforge, mobspawnerforge]
+    usage: /spawnerforge
+  givespawner:
+    description: Gives custom mob spawner item to a player (OP/Console/Store)
+    aliases: [givegpspawner, gspawner, givespawners]
+    usage: /givespawner <player> <mob|preset> [interval] [mobs] [stack]
+permissions:
+  sitakogenpawners.admin:
+    description: Allows administrative access to SitakoGenPawners systems
+    default: op
+  sitakogenpawners.use:
+    description: Allows players to use and trust generators
+    default: true
+  sitakogenpawners.autosell:
+    description: Allows player or rank to use the generator auto-sell feature in PERMISSION mode
+    default: op
+  genpawners.admin:
+    description: Legacy permission alias for admin
+    default: op
+  genpawners.use:
+    description: Legacy permission alias for use
+    default: true
+  genpawners.autosell:
+    description: Legacy permission alias for autosell
+    default: op
+  beacongenerators.admin:
+    description: Legacy permission alias for admin
+    default: op
+  beacongenerators.use:
+    description: Legacy permission alias for use
+    default: true
+  beacongenerators.autosell:
+    description: Legacy permission alias for autosell
+    default: op
